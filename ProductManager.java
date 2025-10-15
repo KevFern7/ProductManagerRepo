@@ -9,3 +9,6 @@ public class ProductManager {
         return price - (price * (percentage / 100));
     }
 }
+
+// This class manages product information and discounts
+
